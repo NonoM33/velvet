@@ -1,0 +1,76 @@
+name: velvet
+description: "Velvet — Premier opérateur ferroviaire grande vitesse privé de France"
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.11.1
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+
+  # State management
+  flutter_bloc: ^9.1.1
+  bloc: ^9.2.0
+
+  # Dependency injection
+  flutter_riverpod: ^3.3.1
+  riverpod: ^3.2.1
+
+  # Navigation
+  go_router: ^17.1.0
+
+  # Network
+  dio: ^5.7.0
+  pretty_dio_logger: ^1.4.0
+
+  # Serialization
+  freezed_annotation: ^3.1.0
+  json_annotation: ^4.9.0
+
+  # Local storage
+  shared_preferences: ^2.3.3
+  flutter_secure_storage: ^10.0.0
+
+  # UI & Animations
+  lottie: ^3.2.0
+  shimmer: ^3.0.0
+  cached_network_image: ^3.4.1
+  smooth_page_indicator: ^2.0.1
+  flutter_animate: ^4.5.2
+  gap: ^3.0.1
+
+  # Fonts & Icons
+  google_fonts: ^8.0.2
+
+  # Utils
+  intl: ^0.20.2
+  equatable: ^2.0.7
+  dartz: ^0.10.1
+  uuid: ^4.5.1
+
+  cupertino_icons: ^1.0.8
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+  # Code generation
+  build_runner: ^2.4.13
+  freezed: ^3.2.5
+  json_serializable: ^6.8.0
+
+  # Testing
+  bloc_test: ^10.0.0
+  mocktail: ^1.0.4
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/images/
+    - assets/animations/
